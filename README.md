@@ -34,7 +34,7 @@
 ### From VS Code Marketplace
 1. Open **VS Code**.
 2. Go to **Extensions**.
-3. Search for **"Code Context AI"**.
+3. Search for **"Code Context AI"** (AsuByte).
 4. Click **Install**.
 
 ### Manual Installation
