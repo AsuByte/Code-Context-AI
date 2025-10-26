@@ -5,7 +5,7 @@
 
 **AI-powered multi-repository pattern analysis for VS Code** - Detect code patterns, health issues, and team expertise across your entire codebase.
 
-![Demo](https://i.imgur.com/lS8p3Yu.gif)
+![Demo]([https://i.imgur.com/lS8p3Yu.gif](https://github.com/user-attachments/assets/19a69463-f181-4f1c-adfd-d0d5b5814bc5))
 
 ## Features
 
