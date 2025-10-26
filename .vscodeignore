@@ -1,0 +1,31 @@
+# Environment
+.env
+.env.*
+
+# Build and development
+esbuild.js
+*.map
+*.ts
+tsconfig.json
+
+# Tests
+tests/
+coverage/
+*.test.js
+playwright.config.js
+
+# Version control
+.gitignore
+.github/
+
+# Package managers  
+pnpm-lock.yaml
+pnpm-workspace.yaml
+package-lock.json
+yarn.lock
+
+# Large media files
+media/demo.gif
+
+# VS Code config
+.vscode/
