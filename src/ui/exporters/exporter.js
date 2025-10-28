@@ -1,4 +1,4 @@
-import { HTMLExporter } from "./exporter_html";
+import { HTMLExporter } from "./exporter_html.js";
 
 export class Exporter {
   constructor() {

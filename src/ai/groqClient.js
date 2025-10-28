@@ -1,6 +1,3 @@
-import * as dotenv from 'dotenv';
-dotenv.config();
-
 export class GroqClient {
   constructor() {
     this.apiKey = process.env.CODE_CONTEXT_AI;

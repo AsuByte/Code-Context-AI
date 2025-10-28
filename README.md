@@ -29,6 +29,11 @@
 - **Executive Summaries**: High-level insights for technical leadership.
 - **Actionable Recommendations**: Prioritized improvement plans.
 
+### Limited Analysis With:
+- **Single projects** without multiple sub-projects.
+- **Flat structure repositories** with only one package.json.
+- **Libraries or packages** without workspace configuration.
+
 ## Installation
 
 ### From VS Code Marketplace
@@ -46,10 +51,10 @@ git clone https://github.com/yourusername/code-context-ai.git
 cd code-context-ai
 
 # Install dependencies
-npm or pnpm install
+npm, pnpm or yarn install
 
 # Package the extension
 npm run package
 
 # Install the VSIX file
-code --install-extension code-context-ai-1.0.0.vsix
+code --install-extension code-context-ai-2.0.0.vsix

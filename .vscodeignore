@@ -3,10 +3,11 @@
 .env.*
 
 # Build and development
-esbuild.js
-*.map
+node_modules/**
+src/
 *.ts
-tsconfig.json
+*.map
+esbuild.js
 
 # Tests
 tests/
@@ -18,14 +19,13 @@ playwright.config.js
 .gitignore
 .github/
 
-# Package managers  
+# Package managers
 pnpm-lock.yaml
-pnpm-workspace.yaml
 package-lock.json
 yarn.lock
 
-# Large media files
-media/demo.gif
-
 # VS Code config
 .vscode/
+
+# Large media files
+media/demo.gif

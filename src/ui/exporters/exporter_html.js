@@ -1,5 +1,5 @@
 import * as vscode from "vscode";
-import * as path from "path";
+import path from "path";
 import { dashboardStyles } from "../dashboard/dashboard_styles.js";
 import { MetricsGrid } from "../sections/metrics.js";
 import { HealthList } from "../sections/healths.js";

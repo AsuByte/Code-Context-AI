@@ -42,7 +42,7 @@ export class GitAnalyzer {
 
       return this._parseGitLog(stdout);
     } catch (error) {
-      return this._getMockContributors(projectPath);
+      return [];
     }
   }
 
@@ -128,6 +128,7 @@ export class GitAnalyzer {
     const developers = new Map();
 
     projectData.forEach((project) => {
+      if (!Array.isArray(project.contributors)) return;
       project.contributors.forEach((contributor) => {
         if (this._isRealContributor(contributor)) {
           if (!developers.has(contributor.name)) {
@@ -227,30 +228,5 @@ export class GitAnalyzer {
     if (project.type.includes("typescript")) techs.add("typescript");
 
     return Array.from(techs);
-  }
-
-  _getMockContributors() {
-    return [
-      {
-        name: "Amelia Harrison",
-        commitCount: Math.floor(Math.random() * 20) + 5,
-        files: [
-          "src/components/Header.js",
-          "src/app/Home.js",
-          "package.json",
-        ],
-        expertise: ["frontend", "react", "svelte"],
-      },
-      {
-        name: "Jack Thomson",
-        commitCount: Math.floor(Math.random() * 15) + 3,
-        files: [
-          "src/api/routes.js",
-          "src/models/User.js",
-          "database/schema.js",
-        ],
-        expertise: ["backend", "api-design", "database"],
-      },
-    ];
   }
 }
