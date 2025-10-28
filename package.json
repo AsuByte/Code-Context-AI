@@ -2,7 +2,7 @@
   "publisher": "AsuByte",
   "name": "code-context-ai",
   "displayName": "Code Context AI",
-  "version": "2.0.0",
+  "version": "2.0.3",
   "type": "module",
   "description": "AI-powered multi-repo pattern analysis.",
   "main": "./out/extension.js",
@@ -14,7 +14,9 @@
     "vscode": "^1.105.0"
   },
   "categories": [
-    "Other"
+    "AI",
+    "Programming Languages",
+    "Visualization"
   ],
   "activationEvents": [
     "onStartupFinished"

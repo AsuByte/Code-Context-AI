@@ -57,4 +57,4 @@ npm, pnpm or yarn install
 npm run package
 
 # Install the VSIX file
-code --install-extension code-context-ai-2.0.0.vsix
+code --install-extension code-context-ai-2.0.3.vsix
