@@ -5,7 +5,7 @@
 
 **AI-powered multi-repository pattern analysis for VS Code** - Detect code patterns, health issues, and team expertise across your entire codebase.
 
-![Demo](https://i.imgur.com/lS8p3Yu.gif)
+![Image](https://github.com/user-attachments/assets/5e6b5722-b7d8-485b-a3a3-7e2411cb1e87)
 
 ## Features
 
@@ -39,7 +39,7 @@
 ### From VS Code Marketplace
 1. Open **VS Code**.
 2. Go to **Extensions**.
-3. Search for **"Code Context AI"**.
+3. Search for **"Code Context AI"** (AsuByte).
 4. Click **Install**.
 
 ### Manual Installation
