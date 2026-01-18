@@ -1,6 +1,6 @@
 # Code Context AI
 
-[![VS Code Version](https://img.shields.io/badge/VS%20Code-^1.105.0-blue.svg)](https://code.visualstudio.com/)
+[![VS Code Version](https://img.shields.io/badge/VS%20Code-^1.110.0-blue.svg)](https://code.visualstudio.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 **AI-powered multi-repository pattern analysis for VS Code** - Detect code patterns, health issues, and team expertise across your entire codebase.

@@ -2,7 +2,7 @@
   "publisher": "AsuByte",
   "name": "code-context-ai",
   "displayName": "Code Context AI",
-  "version": "2.0.3",
+  "version": "2.0.4",
   "type": "module",
   "description": "AI-powered multi-repo pattern analysis.",
   "main": "./out/extension.js",
@@ -11,7 +11,7 @@
     "url": "https://github.com/AsuByte/code-context-ai.git"
   },
   "engines": {
-    "vscode": "^1.105.0"
+    "vscode": "^1.109.1"
   },
   "categories": [
     "AI",
@@ -23,8 +23,7 @@
   ],
   "scripts": {
     "vscode:prepublish": "node esbuild.js",
-    "compile": "node esbuild.js",
-    "cz": "cz"
+    "compile": "node esbuild.js"
   },
   "icon": "media/icon.png",
   "contributes": {
@@ -48,29 +47,16 @@
   "author": "AsuByte",
   "license": "MIT",
   "devDependencies": {
-    "@commitlint/cz-commitlint": "^20.1.0",
-    "@playwright/test": "^1.56.1",
-    "@types/node": "^24.9.1",
-    "@types/vscode": "^1.105.0",
-    "@vscode/vsce": "^3.6.2",
-    "commitizen": "^4.3.1",
-    "esbuild": "^0.25.11",
-    "glob": "^9.3.5"
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^24.10.9",
+    "@types/vscode": "^1.108.1",
+    "@vscode/vsce": "^3.7.1",
+    "esbuild": "^0.25.12"
   },
   "dependencies": {
-    "axios": "^1.12.2",
+    "axios": "^1.13.2",
     "dotenv": "^17.2.3",
-    "jspdf": "^3.0.3"
-  },
-  "config": {
-    "commitizen": {
-      "path": "@commitlint/cz-commitlint"
-    }
-  },
-  "overrides": {
-    "inflight": "^1.0.6",
-    "inquirer": "^8.2.5",
-    "glob": "^9.3.5"
+    "jspdf": "^3.0.4"
   },
   "packageManager": "pnpm@10.19.0+sha512.c9fc7236e92adf5c8af42fd5bf1612df99c2ceb62f27047032f4720b33f8eacdde311865e91c411f2774f618d82f320808ecb51718bfa82c060c4ba7c76a32b8"
 }

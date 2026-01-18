@@ -1,0 +1,5 @@
+onlyBuiltDependencies:
+  - '@vscode/vsce-sign'
+  - core-js
+  - esbuild
+  - keytar

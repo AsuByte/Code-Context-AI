@@ -72,7 +72,8 @@ export class ChartRenderer {
             },
             options: {
                 responsive: true,
-                maintainAspectRatio: false,
+                maintainAspectRatio: true,
+                aspectRatio: 1.5,
                 cutout: '45%',
                 plugins: {
                     legend: { 
